@@ -9,3 +9,7 @@ The Spin Framework team and community take security vulnerabilities very serious
 We will disclose any security vulnerabilities in our [Security Advisories](https://github.com/spinframework/spin-operator/security/advisories).
 
 All vulnerabilities and associated information will be treated with full confidentiality. We are thankful for your efforts in keeping the Spin Operator secure, and we will publicly acknowledge your contributions if you wish.
+
+## Email Contact
+
+cncf-spin-framework-security@lists.cncf.io
